@@ -110,7 +110,7 @@ vacuum = st.sidebar.checkbox("Vacuum Environment Mode", value=False)
 data = simulate_instrument(fl, l_mm, slit, wl_min, wl_max, tk, t_int, tc, vacuum)
 
 # --- 4. DATA VISUALIZATION DASHBOARD ---
-st.title("JHU/APL ASPIRE Spectrometer Response Model")
+st.title("Spectrometer Simulator")
 
 #new stuff--------------------------
 
