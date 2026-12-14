@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # --- 1. PAGE CONFIGURATION ---
-st.set_page_config(page_title="JHU/APL ASPIRE Spectrometer Engine", layout="wide")
+st.set_page_config(page_title="Spectrometer Simulator", layout="wide")
 
 # Constants
 K_BOLTZ = 1.380649e-23
